@@ -9,11 +9,11 @@ class Cat (val name: String, var age: Int, var weight: Int) {
         return false
     }
 
-    fun eat() {
-        if (weight < 20) {
-            weight++
+    fun eat(amount) {
+        weight = weight + amount
+        if (weight > 20) {
+            weight = 20
         }
-        else weight = 20
     }
 
     override fun toString() : String {
