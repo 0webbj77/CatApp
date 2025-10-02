@@ -9,7 +9,7 @@ class Cat (val name: String, var age: Int, var weight: Int) {
         return false
     }
 
-    fun eat(amount) {
+    fun eat(amount: Int) {
         weight = weight + amount
         if (weight > 20) {
             weight = 20

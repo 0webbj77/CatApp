@@ -3,6 +3,7 @@ fun main() {
     val clyde = Cat("Clyde", 5, 5)
     binnie.walk()
     clyde.walk()
+    clyde.eat(2)
     println(binnie)
     println(clyde)
 }
